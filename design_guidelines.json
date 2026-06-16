@@ -1,0 +1,139 @@
+{
+  "brand_identity": {
+    "name": "Hope Accountancy",
+    "mission": "To provide ultra-premium, trustworthy, and sophisticated accounting services to UK SMBs.",
+    "aesthetic": "Luxury Deep Green, Glassmorphism, Textured, Corporate Fintech (£20k agency feel)",
+    "target_audience": "UK Small-to-Medium Businesses seeking premium partnership"
+  },
+  "design_system": {
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0B3D2E",
+          "dark": "#0A2E22",
+          "light": "#1F7A5A",
+          "foreground": "#FFFFFF"
+        },
+        "secondary": {
+          "DEFAULT": "#1F7A5A",
+          "foreground": "#FFFFFF"
+        },
+        "background": {
+          "DEFAULT": "#F1F8F4",
+          "dark": "#0A2E22",
+          "paper": "#FFFFFF"
+        },
+        "text": {
+          "primary": "#111827",
+          "secondary": "#4B5563",
+          "muted": "#9CA3AF",
+          "inverse": "#FFFFFF"
+        },
+        "accent": {
+          "gold": "#D4AF37",
+          "glass_border": "rgba(255, 255, 255, 0.2)"
+        }
+      },
+      "gradients": {
+        "hero": "linear-gradient(135deg, #0A2E22 0%, #0B3D2E 100%)",
+        "glass": "linear-gradient(180deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%)",
+        "surface": "linear-gradient(to bottom right, #F1F8F4, #FFFFFF)"
+      }
+    },
+    "typography": {
+      "font_family": {
+        "heading": "Poppins, sans-serif",
+        "body": "Inter, sans-serif"
+      },
+      "weights": {
+        "heading": {
+          "bold": 700,
+          "semibold": 600
+        },
+        "body": {
+          "regular": 400,
+          "medium": 500
+        }
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl tracking-tight font-bold",
+        "h2": "text-4xl md:text-5xl tracking-tight font-semibold",
+        "h3": "text-2xl md:text-3xl font-semibold",
+        "body_lg": "text-lg md:text-xl leading-relaxed",
+        "body_base": "text-base leading-relaxed text-gray-600"
+      }
+    },
+    "spacing": {
+      "container": "max-w-7xl mx-auto px-6 md:px-12",
+      "section_padding": "py-24 md:py-32",
+      "element_gap": "gap-8 md:gap-12"
+    },
+    "visual_enhancers": {
+      "glassmorphism": {
+        "card": "bg-white/10 backdrop-blur-md border border-white/20 shadow-xl",
+        "dark_glass": "bg-black/20 backdrop-blur-lg border border-white/10 shadow-2xl"
+      },
+      "shadows": {
+        "floating": "0 20px 40px -10px rgba(11, 61, 46, 0.15)",
+        "deep": "0 35px 60px -15px rgba(0, 0, 0, 0.3)"
+      },
+      "border_radius": {
+        "lg": "rounded-3xl",
+        "xl": "rounded-[2rem]"
+      },
+      "textures": {
+        "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#0B3D2E] text-white px-8 py-4 rounded-full hover:bg-[#0A2E22] transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1 font-medium text-lg",
+      "secondary": "bg-white text-[#0B3D2E] border border-[#0B3D2E]/20 px-8 py-4 rounded-full hover:bg-[#F1F8F4] transition-all duration-300 font-medium text-lg",
+      "glass": "bg-white/10 backdrop-blur-md text-white border border-white/30 px-8 py-4 rounded-full hover:bg-white/20 transition-all duration-300"
+    },
+    "cards": {
+      "service_card": "group relative overflow-hidden rounded-3xl bg-white p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#0B3D2E]/20",
+      "trust_card": "bg-white/80 backdrop-blur-xl border border-white/40 shadow-2xl rounded-2xl p-6 flex items-center gap-4"
+    },
+    "inputs": {
+      "default": "bg-white/50 border border-gray-200 focus:border-[#0B3D2E] focus:ring-1 focus:ring-[#0B3D2E] rounded-xl px-4 py-3 outline-none transition-all"
+    }
+  },
+  "layout_strategies": {
+    "hero": "Split layout or centered with floating glass elements. Deep green background with noise texture.",
+    "services": "Horizontal scroll carousel with snap-scrolling or Bento grid layout.",
+    "testimonials": "Masonry grid or large floating cards with parallax effect.",
+    "trust_strip": "Infinite marquee of partner logos with grayscale to opacity transition."
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1676390377080-b1b08f39c228?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "office_interior": "https://images.unsplash.com/photo-1631248119882-c30225ac9904?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "meeting_professional": "https://images.pexels.com/photos/7821907/pexels-photo-7821907.jpeg",
+      "team_diverse": "https://images.pexels.com/photos/6930549/pexels-photo-6930549.jpeg",
+      "abstract_glass": "https://images.unsplash.com/photo-1746796451196-5225bdcf3955?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "icons": "Use Lucide React icons with thin strokes (1.5px) for elegance."
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'framer-motion' for animations and 'lucide-react' for icons if not present.",
+    "2. THEME: Implement the custom color palette in 'tailwind.config.js' extending the theme.",
+    "3. FONTS: Import Poppins (400,600,700) and Inter (400,500) from Google Fonts in 'index.css'.",
+    "4. TEXTURE: Add the noise texture as a global background utility class.",
+    "5. GLASSMORPHISM: Create a reusable 'GlassCard' component that accepts children and className.",
+    "6. ANIMATION: Use Framer Motion for all entrance animations (fade-up, stagger-children).",
+    "7. LAYOUT: Ensure all sections have generous padding (py-24 or py-32). Do not cram content.",
+    "8. ADMIN: Keep the admin dashboard clean and functional, using the 'hope-light' background but standard Shadcn components for forms.",
+    "9. IMAGES: Use the provided image URLs for specific sections. Do not use placeholders.",
+    "10. TESTID: Add 'data-testid' to all interactive elements (buttons, links, inputs)."
+  ],
+  "universal_guidelines": [
+    "Avoid generic centered layouts. Use asymmetry to create tension and interest.",
+    "Do not use pure black (#000000). Use the deep green (#0A2E22) or dark gray (#111827) instead.",
+    "Ensure text contrast meets WCAG AA standards, especially on glass backgrounds.",
+    "Use 'sonner' for toast notifications.",
+    "Components must use named exports.",
+    "Pages must use default exports."
+  ]
+}

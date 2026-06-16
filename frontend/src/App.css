@@ -1,0 +1,255 @@
+/* Hope Accountancy - Premium Styles */
+
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1000;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+}
+
+.whatsapp-float svg {
+    width: 32px;
+    height: 32px;
+    fill: white;
+}
+
+/* Premium Header */
+.header-glass {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+/* Service Card Carousel */
+.service-carousel {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: 20px 0;
+    scrollbar-width: none;
+}
+
+.service-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.service-carousel > * {
+    scroll-snap-align: start;
+    flex-shrink: 0;
+}
+
+/* Testimonial Carousel */
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(11, 61, 46, 0.08);
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 10px 40px rgba(11, 61, 46, 0.08);
+    transition: all 0.4s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(11, 61, 46, 0.12);
+}
+
+/* Hero Background Shapes */
+.hero-shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.3;
+}
+
+.hero-shape-1 {
+    width: 400px;
+    height: 400px;
+    background: #1F7A5A;
+    top: -100px;
+    right: -100px;
+}
+
+.hero-shape-2 {
+    width: 300px;
+    height: 300px;
+    background: #0B3D2E;
+    bottom: -50px;
+    left: -50px;
+}
+
+/* Home Page Demo Theme */
+.home-grid {
+    background-image:
+        linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 42px 42px;
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent);
+}
+
+.home-orb {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(80px);
+    opacity: 0.55;
+    animation: home-orb-float 10s ease-in-out infinite;
+}
+
+.home-orb-one {
+    top: -80px;
+    right: -40px;
+    width: 320px;
+    height: 320px;
+    background: rgba(34, 211, 238, 0.34);
+}
+
+.home-orb-two {
+    left: -80px;
+    bottom: 10%;
+    width: 280px;
+    height: 280px;
+    background: rgba(16, 185, 129, 0.22);
+    animation-delay: 1.4s;
+}
+
+.home-orb-three {
+    top: -60px;
+    left: 50%;
+    width: 360px;
+    height: 200px;
+    transform: translateX(-50%);
+    background: rgba(34, 211, 238, 0.22);
+}
+
+.home-glow-card {
+    position: relative;
+}
+
+.home-glow-card::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(34, 211, 238, 0.55), rgba(16, 185, 129, 0.2), rgba(255, 255, 255, 0.14));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+/* Trust Badge */
+.trust-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 16px 24px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Rating Stars */
+.stars {
+    display: flex;
+    gap: 4px;
+}
+
+.star {
+    color: #D4AF37;
+}
+
+/* Admin Dashboard */
+.admin-sidebar {
+    background: linear-gradient(180deg, #0A2E22 0%, #0B3D2E 100%);
+    min-height: 100vh;
+}
+
+/* Form Styles */
+.form-input {
+    @apply w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 outline-none transition-all;
+    @apply focus:border-cyan-300 focus:ring-4 focus:ring-cyan-100;
+}
+
+.form-textarea {
+    @apply min-h-[120px] w-full resize-y rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 outline-none transition-all;
+    @apply focus:border-cyan-300 focus:ring-4 focus:ring-cyan-100;
+}
+
+/* Blog Card */
+.blog-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(11, 61, 46, 0.06);
+    transition: all 0.4s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(11, 61, 46, 0.12);
+}
+
+.blog-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.blog-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Page Transitions */
+.page-enter {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.page-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Loading Skeleton */
+.skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s infinite;
+}
+
+@keyframes skeleton-loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+@keyframes home-orb-float {
+    0%, 100% {
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+        transform: translate3d(0, 18px, 0) scale(1.05);
+    }
+}
